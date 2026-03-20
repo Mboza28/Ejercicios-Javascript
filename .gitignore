@@ -1,0 +1,14 @@
+# Extensiones de editores
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+
+# Archivos temporales de SO
+.DS_Store
+Thumbs.db
+
+# Si por casualidad usaste npm en algún ejercicio
+node_modules/
